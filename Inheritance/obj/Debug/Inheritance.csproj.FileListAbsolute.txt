@@ -1,0 +1,8 @@
+D:\25.11.6491\Inheritance\obj\Debug\Inheritance.csproj.AssemblyReference.cache
+D:\25.11.6491\Inheritance\obj\Debug\Inheritance.csproj.SuggestedBindingRedirects.cache
+D:\25.11.6491\Inheritance\obj\Debug\Inheritance.csproj.CoreCompileInputs.cache
+D:\25.11.6491\Inheritance\bin\Debug\Inheritance.exe.config
+D:\25.11.6491\Inheritance\bin\Debug\Inheritance.exe
+D:\25.11.6491\Inheritance\bin\Debug\Inheritance.pdb
+D:\25.11.6491\Inheritance\obj\Debug\Inheritance.exe
+D:\25.11.6491\Inheritance\obj\Debug\Inheritance.pdb
